@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="2dp"
+    android:background="?attr/selectableItemBackgroundBorderless">
+
+    <!-- Thumbnail -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/gallery_fragment_label"
+        tools:src="@android:drawable/ic_menu_gallery" />
+
+    <!-- Video indicator overlay (gradient) -->
+    <View
+        android:id="@+id/videoIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:visibility="gone" />
+
+    <!-- Play icon for video -->
+    <ImageView
+        android:id="@+id/playIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:src="@android:drawable/ic_media_play"
+        android:visibility="gone"
+        android:background="@drawable/play_icon_background"
+        app:tint="@color/white"
+        android:contentDescription="@string/video_fragment_label" />
+
+</FrameLayout>

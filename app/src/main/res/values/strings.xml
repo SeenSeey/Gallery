@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Gallery</string>
+    <string name="photo_fragment_label">Photo</string>
+    <string name="video_fragment_label">Video</string>
+    <string name="gallery_fragment_label">Gallery</string>
+    <string name="switch_camera">Switch Camera</string>
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="storage_permission_required">Storage permission is required to save photos</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_permanently_denied">Some permissions were denied. Please enable them in app settings to use this feature.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="audio_permission_required">Audio recording permission is required to record video</string>
+    <string name="photo_saved">Photo saved successfully</string>
+    <string name="video_saved">Video saved successfully</string>
+    <string name="error_saving_photo">Error saving photo</string>
+    <string name="error_saving_video">Error saving video</string>
+    <string name="no_media_files">No media files yet</string>
+    <string name="create_photo">Create Photo</string>
+    <string name="back">Back</string>
+    <string name="delete">Delete</string>
+    <string name="play_pause">Play/Pause</string>
+    <string name="delete_confirmation">Delete this file?</string>
+    <string name="file_deleted">File deleted</string>
+    <string name="error_deleting_file">Error deleting file</string>
+    <string name="media_viewer">Media Viewer</string>
+    <string name="aspect_ratio_4_3">4:3</string>
+    <string name="aspect_ratio_16_9">16:9</string>
+    <string name="aspect_ratio_1_1">1:1</string>
+    <string name="aspect_ratio_9_16">9:16</string>
+</resources>
